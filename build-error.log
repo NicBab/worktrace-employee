@@ -1,0 +1,303 @@
+
+> worktrace-employee@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ ⚠ Compiled with warnings in 1444ms
+
+./src/features/employee/components/EmployeeExpenses.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeExpenses.jsx
+
+./src/features/employee/components/EmployeeExpenses.jsx
+Attempted import error: 'useSearchParams' is not exported from '@/lib/navigation' (imported as 'useSearchParams').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeExpenses.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'NavLink' is not exported from '@/lib/navigation' (imported as 'NavLink').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'useSearchParams' is not exported from '@/lib/navigation' (imported as 'useSearchParams').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeWork.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeWork.jsx
+
+./src/features/employee/components/EmployeeWork.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeWork.jsx
+
+./src/features/mobile/components/MobileHome.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileHome.jsx
+
+./src/features/mobile/components/MobileJobs.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileJobs.jsx
+
+./src/features/mobile/components/MobileLayout.jsx
+Attempted import error: 'useLocation' is not exported from '@/lib/navigation' (imported as 'useLocation').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileLayout.jsx
+
+./src/features/mobile/components/MobileLayout.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileLayout.jsx
+
+./src/features/mobile/components/MobileMore.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileMore.jsx
+
+./src/features/mobile/components/MobileReports.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileReports.jsx
+
+./src/features/mobile/components/MobileScan.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileScan.jsx
+
+./src/features/mobile/components/MobileSyncCenter.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileSyncCenter.jsx
+
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+Attempted import error: 'useParams' is not exported from '@/lib/navigation' (imported as 'useParams').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+
+ ⚠ Compiled with warnings in 1207ms
+
+./src/features/employee/components/EmployeeExpenses.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeExpenses.jsx
+
+./src/features/employee/components/EmployeeExpenses.jsx
+Attempted import error: 'useSearchParams' is not exported from '@/lib/navigation' (imported as 'useSearchParams').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeExpenses.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeHome.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeHome.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeLayout.jsx
+Attempted import error: 'NavLink' is not exported from '@/lib/navigation' (imported as 'NavLink').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeLayout.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'useSearchParams' is not exported from '@/lib/navigation' (imported as 'useSearchParams').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeReports.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeReports.jsx
+
+./src/features/employee/components/EmployeeWork.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeWork.jsx
+
+./src/features/employee/components/EmployeeWork.jsx
+Attempted import error: 'Link' is not exported from '@/lib/navigation' (imported as 'Link').
+
+Import trace for requested module:
+./src/features/employee/components/EmployeeWork.jsx
+
+./src/features/mobile/components/MobileHome.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileHome.jsx
+
+./src/features/mobile/components/MobileJobs.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileJobs.jsx
+
+./src/features/mobile/components/MobileLayout.jsx
+Attempted import error: 'useLocation' is not exported from '@/lib/navigation' (imported as 'useLocation').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileLayout.jsx
+
+./src/features/mobile/components/MobileLayout.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileLayout.jsx
+
+./src/features/mobile/components/MobileMore.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileMore.jsx
+
+./src/features/mobile/components/MobileReports.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileReports.jsx
+
+./src/features/mobile/components/MobileScan.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileScan.jsx
+
+./src/features/mobile/components/MobileSyncCenter.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileSyncCenter.jsx
+
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+Attempted import error: 'useParams' is not exported from '@/lib/navigation' (imported as 'useParams').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+Attempted import error: 'useNavigate' is not exported from '@/lib/navigation' (imported as 'useNavigate').
+
+Import trace for requested module:
+./src/features/mobile/components/MobileWorkOrderDetail.jsx
+
+ ✓ Compiled successfully in 2.8s
+   Linting and checking validity of types ...
+ ⨯ ESLint: Cannot find module '/Users/nicbabineaux/Documents/next_projects/worktrace/worktrace-employee/node_modules/eslint-config-next/core-web-vitals' imported from /Users/nicbabineaux/Documents/next_projects/worktrace/worktrace-employee/eslint.config.mjs Did you mean to import "eslint-config-next/core-web-vitals.js"?
+   Collecting page data ...
+   Generating static pages (0/17) ...
+Error occurred prerendering page "/mobile/storage". Read more: https://nextjs.org/docs/messages/prerender-error
+ReferenceError: window is not defined
+    at 5673 (.next/server/app/mobile/sync/page.js:1:776)
+    at c (.next/server/webpack-runtime.js:1:127)
+    at 71890 (.next/server/chunks/401.js:1:4596)
+    at Object.c [as require] (.next/server/webpack-runtime.js:1:127) {
+  digest: '2141244572'
+}
+Export encountered an error on /mobile/storage/page: /mobile/storage, exiting the build.
+ ⨯ Next.js build worker exited with code: 1 and signal: null
