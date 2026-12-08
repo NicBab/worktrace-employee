@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate, useLocation } from "@/lib/navigation";
+import { useNavigate, useLocation } from "react-router-dom";
 import {
   BarChart3, Activity, FolderKanban, Users, ShieldCheck, Package, Wrench,
   DollarSign, Building2, FileCheck, FileText, Target, Settings, Zap,

@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { ChevronRight } from "lucide-react";
 

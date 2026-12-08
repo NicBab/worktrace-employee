@@ -1,0 +1,1 @@
+Migration candidate only. Registry unavailable; run npm install with Node 24 to regenerate lockfile, then npm run typecheck, npm run lint, npm run build and npm run dev. Do not force peer dependencies. Preview apps retain React Router and mock data; native routing and visual parity not verified.

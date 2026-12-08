@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { LogOut, Settings, User, ShieldCheck, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {

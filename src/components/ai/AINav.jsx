@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useLocation } from "@/lib/navigation";
+import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { AI_NAV_ITEMS } from "@/lib/ai/aiConfig";
 import AIIcon from "./AIIcon";

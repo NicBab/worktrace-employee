@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { Search, ArrowRight, CornerDownLeft, ClipboardList, Users, FolderKanban, HardHat, Plus, Package, Truck, FileText, Receipt, ShoppingCart, Building2, Eye, BarChart3, Settings as SettingsIcon, Sun, Moon, Star } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";

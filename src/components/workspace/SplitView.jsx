@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { X, Maximize2, ChevronLeft, ChevronRight, PanelRightClose, PanelRightOpen } from "lucide-react";

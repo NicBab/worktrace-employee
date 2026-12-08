@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 import { FileText, ShieldCheck, ChevronRight } from "lucide-react";
 import SectionCard from "@/components/shared/SectionCard";
 import EmptyState from "@/components/shared/EmptyState";

@@ -1,6 +1,6 @@
 import React from "react";
 import { Lock, ArrowUpRight } from "lucide-react";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 export function UpgradePrompt({ title = "Upgrade to unlock", description, featureLabel, className }) {

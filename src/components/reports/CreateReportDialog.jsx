@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import {
   Search, ClipboardList, FolderKanban, FileText, ShieldCheck, Loader2, Plus, Check,
 } from "lucide-react";

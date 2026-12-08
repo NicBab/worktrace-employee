@@ -1,6 +1,6 @@
 import React from "react";
 import Logo from "@/components/brand/Logo";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 
 // WorkTrace branded premium auth layout. Preserves the AuthLayout props contract
 // (icon, title, subtitle, footer, children) used by the platform auth pages.

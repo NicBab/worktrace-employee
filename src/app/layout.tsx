@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import Providers from "./providers";
-import "../index.css";
-export const metadata = {title:"Worktrace — employee"};
-export default function Layout({children}:{children:ReactNode}) {return <html lang="en"><body><Providers>{children}</Providers></body></html>}
+import "./globals.css";
+export const metadata = {title:"Worktrace — employee", robots:{index:false,follow:false}};
+export default function RootLayout({children}:{children:ReactNode}) {return <html lang="en"><body>{children}</body></html>}

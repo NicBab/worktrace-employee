@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "@/lib/navigation";
+import { NavLink } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { EnterpriseIcon } from "@/components/enterprise/EnterpriseIcons";
 import { ENTERPRISE_NAV } from "@/lib/enterprise/enterpriseConfig";

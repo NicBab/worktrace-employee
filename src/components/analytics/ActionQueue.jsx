@@ -2,7 +2,7 @@ import React from "react";
 import { cn } from "@/lib/utils";
 import { AlertTriangle, AlertOctagon, Package, Clock, ShieldAlert } from "lucide-react";
 import { formatCurrency, formatRelativeTime } from "@/lib/format";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 
 const severityConfig = {
   emergency: { color: "text-red-400 bg-red-500/10 border-red-500/30", icon: AlertOctagon, label: "Emergency" },

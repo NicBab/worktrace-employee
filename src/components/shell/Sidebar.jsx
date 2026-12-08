@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useLocation } from "@/lib/navigation";
+import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import NavIcons from "./navIcons";
 import { NAV_SECTIONS, flattenNav } from "@/lib/navigation";

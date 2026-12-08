@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { Search, Sun, Moon, Menu, Plus, Command } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/lib/theme/ThemeContext";

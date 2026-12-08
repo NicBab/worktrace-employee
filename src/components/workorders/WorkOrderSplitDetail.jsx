@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { WOStatusBadge, WOPriorityBadge } from "@/components/ops/StatusBadges";
 import FavoriteButton from "@/components/workspace/FavoriteButton";
 import { formatDate, formatTime, relativeTime } from "@/lib/format";

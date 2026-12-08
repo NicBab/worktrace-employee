@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { ArrowLeft, HelpCircle, Search } from "lucide-react";
 import { useBackNavigation } from "@/lib/hooks/useBackNavigation";

@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "@/lib/navigation";
+import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import SectionCard from "@/components/shared/SectionCard";

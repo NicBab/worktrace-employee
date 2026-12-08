@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, Star, StarOff } from "lucide-react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { getPreviewRenderer } from "@/lib/workspace/previewRegistry";
 import { useWorkspacePreferences } from "@/lib/workspace/useWorkspacePreferences";
 import { cn } from "@/lib/utils";

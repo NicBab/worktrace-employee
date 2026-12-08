@@ -1,5 +1,7 @@
-import React, { useMemo, useState } from "react";
-import { useNavigate } from "@/lib/navigation";
+import React, { useEffect, useMemo, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { base44 } from "@/api/base44Client";
+import { useOrg } from "@/lib/org/OrgContext";
 import { Bell, Check, CheckCheck, Inbox } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
@@ -28,15 +30,46 @@ export default function NotificationDrawer() {
   const [filter, setFilter] = useState("all");
   const [items, setItems] = useState(DEMO_NOTIFICATIONS);
   const navigate = useNavigate();
+  const { activeOrgId } = useOrg();
   const unread = items.filter((n) => !n.readAt).length;
+
+  // Live notifications for the active organization (report sign-offs, corrections, etc.).
+  useEffect(() => {
+    let active = true;
+    base44.entities.Notification.filter({ organizationId: activeOrgId }, "-created_date", 50)
+      .then((rows) => {
+        if (!active) return;
+        if (rows.length === 0) {
+          setItems(DEMO_NOTIFICATIONS);
+          return;
+        }
+        setItems(rows.map((r) => ({ ...r, createdAt: r.created_date })));
+      })
+      .catch(() => active && setItems(DEMO_NOTIFICATIONS));
+    return () => {
+      active = false;
+    };
+  }, [activeOrgId]);
 
   const filtered = useMemo(
     () => (filter === "all" ? items : items.filter((n) => n.category === filter)),
     [items, filter]
   );
 
-  const markRead = (id) => setItems((prev) => prev.map((n) => (n.id === id ? { ...n, readAt: new Date().toISOString() } : n)));
-  const markAllRead = () => setItems((prev) => prev.map((n) => ({ ...n, readAt: n.readAt || new Date().toISOString() })));
+  const markRead = (id) => {
+    const readAt = new Date().toISOString();
+    setItems((prev) => prev.map((n) => (n.id === id ? { ...n, readAt } : n)));
+    if (!String(id).startsWith("n-")) {
+      base44.entities.Notification.update(id, { readAt }).catch(() => {});
+    }
+  };
+  const markAllRead = () => {
+    const readAt = new Date().toISOString();
+    setItems((prev) => prev.map((n) => ({ ...n, readAt: n.readAt || readAt })));
+    base44.entities.Notification
+      .updateMany({ organizationId: activeOrgId, readAt: null }, { $set: { readAt } })
+      .catch(() => {});
+  };
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate } from "@/lib/navigation";
+import { useNavigate } from "react-router-dom";
 import { Star, Pin, Clock, X, ChevronRight, Trash2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useWorkspacePreferences } from "@/lib/workspace/useWorkspacePreferences";
