@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* WorkTrace — dark is the primary presentation */
+    --background: 226 30% 5%;
+    --foreground: 210 30% 96%;
+    --card: 226 24% 7%;
+    --card-foreground: 210 30% 96%;
+    --popover: 226 26% 6%;
+    --popover-foreground: 210 30% 96%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 225 16% 13%;
+    --secondary-foreground: 210 30% 96%;
+    --muted: 225 14% 12%;
+    --muted-foreground: 220 12% 58%;
+    --accent: 224 20% 16%;
+    --accent-foreground: 210 30% 96%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 10%;
+    --border: 225 14% 17%;
+    --input: 225 14% 20%;
+    --ring: 217 91% 60%;
+    --chart-1: 217 91% 60%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 262 83% 66%;
+    --chart-5: 0 72% 51%;
+    --radius: 0.625rem;
+    --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 226 28% 4%;
+    --sidebar-foreground: 220 14% 62%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 224 18% 11%;
+    --sidebar-accent-foreground: 210 30% 96%;
+    --sidebar-border: 225 16% 12%;
+    --sidebar-ring: 217 91% 60%;
+  }
+
+  .theme-light {
+    --background: 0 0% 100%;
+    --foreground: 222 22% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 22% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 22% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 22% 11%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 220 14% 96%;
+    --accent-foreground: 222 22% 11%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 71% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 45%;
+    --warning-foreground: 0 0% 10%;
+    --border: 220 13% 91%;
+    --input: 220 13% 89%;
+    --ring: 221 83% 53%;
+    --sidebar-background: 220 20% 98%;
+    --sidebar-foreground: 220 9% 40%;
+    --sidebar-border: 220 13% 90%;
+  }
+
+  /* Accent color overrides — applied via [data-accent="..."] on <html>.
+     Only overrides --primary, --ring, --sidebar-primary, --sidebar-ring, --chart-1
+     so background/foreground/accent-bg tokens stay theme-appropriate. */
+  [data-accent="blue"] {
+    --primary: 217 91% 60%; --ring: 217 91% 60%;
+    --sidebar-primary: 217 91% 60%; --sidebar-ring: 217 91% 60%; --chart-1: 217 91% 60%;
+  }
+  [data-accent="indigo"] {
+    --primary: 243 75% 59%; --ring: 243 75% 59%;
+    --sidebar-primary: 243 75% 59%; --sidebar-ring: 243 75% 59%; --chart-1: 243 75% 59%;
+  }
+  [data-accent="emerald"] {
+    --primary: 160 84% 39%; --ring: 160 84% 39%;
+    --sidebar-primary: 160 84% 39%; --sidebar-ring: 160 84% 39%; --chart-1: 160 84% 39%;
+  }
+  [data-accent="orange"] {
+    --primary: 25 95% 53%; --ring: 25 95% 53%;
+    --sidebar-primary: 25 95% 53%; --sidebar-ring: 25 95% 53%; --chart-1: 25 95% 53%;
+  }
+  [data-accent="crimson"] {
+    --primary: 348 83% 47%; --ring: 348 83% 47%;
+    --sidebar-primary: 348 83% 47%; --sidebar-ring: 348 83% 47%; --chart-1: 348 83% 47%;
+  }
+  [data-accent="purple"] {
+    --primary: 262 83% 66%; --ring: 262 83% 66%;
+    --sidebar-primary: 262 83% 66%; --sidebar-ring: 262 83% 66%; --chart-1: 262 83% 66%;
+  }
+  [data-accent="graphite"] {
+    --primary: 215 16% 55%; --ring: 215 16% 55%;
+    --sidebar-primary: 215 16% 55%; --sidebar-ring: 215 16% 55%; --chart-1: 215 16% 55%;
+  }
+  [data-accent="teal"] {
+    --primary: 173 80% 40%; --ring: 173 80% 40%;
+    --sidebar-primary: 173 80% 40%; --sidebar-ring: 173 80% 40%; --chart-1: 173 80% 40%;
+  }
+
+  /* Density — adjusts base font-size which scales all rem-based spacing */
+  [data-density="compact"] { font-size: 13px; }
+  [data-density="default"] { font-size: 14px; }
+  [data-density="comfortable"] { font-size: 15px; }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/40;
+  }
+}
+
+@layer components {
+  .wt-surface {
+    @apply bg-card border border-border rounded-xl;
+  }
+  .wt-elevated {
+    @apply bg-card border border-border rounded-xl shadow-[0_1px_2px_0_rgba(0,0,0,0.3),0_8px_24px_-12px_rgba(0,0,0,0.5)];
+  }
+  .wt-focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-0;
+  }
+}
+
+@keyframes wt-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.wt-animate-in {
+  animation: wt-fade-in 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
