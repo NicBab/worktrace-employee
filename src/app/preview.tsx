@@ -1,5 +1,5 @@
 "use client";
-import StoreProvider from "./providers";
+import StoreProvider from "./StoreProvider";
 import dynamic from "next/dynamic";
 const App = dynamic(() => import("../App"), {ssr:false});
 export default function Preview() {
