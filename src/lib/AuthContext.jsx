@@ -4,7 +4,7 @@ import {authApi} from '@/store/api/authApi';
 import {baseApi} from '@/store/api/baseApi';
 import {queryClientInstance} from '@/lib/query-client';
 const AuthContext=createContext(null);
-export const loginUrl=(process.env.NEXT_PUBLIC_CLIENT_URL || 'http://localhost:3001').replace(/\/$/,'')+'/login';
+export const loginUrl=(process.env.NEXT_PUBLIC_CLIENT_URL || 'http://localhost:3001').replace(/\/$/,'')+'/login?portal=employee';
 let pending;
 async function call(dispatch,name,arg){
  const request=dispatch(authApi.endpoints[name].initiate(arg,{track:false}));
