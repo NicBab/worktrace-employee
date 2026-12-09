@@ -30,7 +30,7 @@ export default function MobileMore() {
 
   const handleLogout = () => {
     logout();
-    window.location.href = "/login";
+
   };
 
   return (

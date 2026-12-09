@@ -4,6 +4,7 @@ import {
   HardHat, Home, ClipboardList, FileText, Wallet, Wrench, Clock, ArrowLeft, ShieldAlert,
 } from "lucide-react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { useAuth } from "@/lib/AuthContext";
 import { useOrg } from "@/lib/org/OrgContext";
 import { EmployeeProvider, useEmployeeContext } from "@/components/employee/EmployeeContext";
 import { cn } from "@/lib/utils";
@@ -17,7 +18,7 @@ const NAV = [
   { label: "Time & Pay", to: "/employee/pay", icon: Clock },
 ];
 
-const BLOCKED_ROLES = ["Customer Portal User", "Read-Only Auditor"];
+const BLOCKED_ROLES = ["Customer Portal User"];
 
 export default function EmployeeLayout() {
   return (
@@ -28,7 +29,8 @@ export default function EmployeeLayout() {
 }
 
 function EmployeeShell() {
-  const { activeOrg } = useOrg();
+  const { activeOrg, organizations, setActiveOrgId } = useOrg();
+  const { user, logout, allowedPortals } = useAuth();
   const { member, members, setMemberId, signedInRole } = useEmployeeContext();
 
   if (BLOCKED_ROLES.includes(signedInRole)) {
@@ -63,24 +65,10 @@ function EmployeeShell() {
           </div>
 
           <div className="ml-auto flex items-center gap-2">
-            <Select value={member?.id || ""} onValueChange={setMemberId}>
-              <SelectTrigger className="h-8 w-[190px] text-xs">
-                <SelectValue placeholder="Viewing as" />
-              </SelectTrigger>
-              <SelectContent>
-                {members.map((m) => (
-                  <SelectItem key={m.id} value={m.id} className="text-xs">
-                    {m.firstName} {m.lastName} · {m.role}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
-            <Link
-              to="/"
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" /> Office
-            </Link>
+            {organizations.length > 1 && <Select value={activeOrg.id} onValueChange={setActiveOrgId}><SelectTrigger className="h-8 w-[160px] text-xs"><SelectValue /></SelectTrigger><SelectContent>{organizations.map(o=><SelectItem key={o.id} value={o.id}>{o.name}</SelectItem>)}</SelectContent></Select>}
+            <span className="text-xs truncate">{user?.full_name}</span>
+            {allowedPortals.includes("office") && <a className="text-xs" href={process.env.NEXT_PUBLIC_CLIENT_URL || "http://localhost:3001"}>Office</a>}
+            <button className="text-xs text-primary" onClick={logout}>Sign out</button>
           </div>
         </div>
       </header>

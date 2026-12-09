@@ -35,14 +35,13 @@ const QK = {
 // ─── Current member (matches signed-in user to demo team) ─────────────────────
 
 export function useCurrentMember() {
-  const { user } = useAuth();
+  const { user, memberships } = useAuth();
+  const { activeOrgId, membershipRoleName } = useOrg();
+  const membership = memberships.find(m => m.organizationId === activeOrgId);
   return useQuery({
-    queryKey: ["currentMember", user?.id],
-    queryFn: () => {
-      const match = DEMO_TEAM.find((m) => m.email?.toLowerCase() === user?.email?.toLowerCase());
-      return match || DEMO_TEAM[0]; // default to owner
-    },
-    enabled: !!user,
+    queryKey: ["currentMember", user?.id, membership?.id, membershipRoleName],
+    queryFn: () => ({ ...user, id: membership.id, userId: user.id, organizationId: activeOrgId, role: membershipRoleName, status: "active" }),
+    enabled: !!user && !!membership,
   });
 }
 
